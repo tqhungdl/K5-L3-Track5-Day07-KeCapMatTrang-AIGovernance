@@ -78,3 +78,16 @@
 > - Quy tắc bắt buộc datasheet trước khi một tập dữ liệu được dùng để huấn luyện, và ai duyệt datasheet: <link ngay-07/datasheet.md>
 > - Thuộc tính nhạy cảm được giữ riêng để kiểm định thay vì đưa vào mô hình: <link ngay-07/quyet-dinh-thuoc-tinh.csv>
 > - Bốn yêu cầu kiểm được rút từ nguyên tắc AI của OECD (chỉ số, ngưỡng, owner, nhịp kiểm): <link ngay-07/yeu-cau-kiem-duoc.csv>
+
+### Theo dõi và xử lý rủi ro AI
+
+Theo dõi các mục trong [sổ rủi ro AI](../../ngay-07/risk-register.csv). Với rủi ro có điểm từ 15 trở lên, owner nghiệp vụ phải có bằng chứng kiểm soát trước khi cho hệ thống chạy. Các ngưỡng vận hành dưới đây được đề xuất để nhóm chốt trước khi áp dụng.
+
+| Rủi ro | Chỉ số, nhịp kiểm và ngưỡng | Người xử lý và hành động |
+|---|---|---|
+| R01 · DriverFast dùng hồ sơ ngoài phạm vi huấn luyện | Trước mỗi lần huấn luyện, kiểm số hồ sơ ngoài nguồn đã duyệt và số hồ sơ đã phản đối. Ngưỡng cho mỗi loại là 0. | Trưởng phòng Tuyển dụng tài xế dừng huấn luyện nếu phát hiện hồ sơ vi phạm, lọc lại và chuyển bằng chứng cho Pháp chế duyệt trước khi chạy lại. |
+| R02 · Dữ liệu cá nhân đưa vào ChatMau | Hằng tháng, rà số lượt đưa dữ liệu cá nhân vào công cụ. Ngưỡng là 0. | Trưởng phòng Marketing dừng việc đưa dữ liệu cá nhân vào công cụ, báo đầu mối bảo vệ dữ liệu cá nhân để xác định phạm vi và theo dõi việc chuyển sang công cụ được duyệt. |
+| R03 · Giữ nhầm tiền cuốc xe | Trước khi giữ tiền, kiểm 100% đề xuất đã được duyệt thủ công. Hằng tuần, rà tỷ lệ giữ nhầm trên số cuốc đã tạm giữ và có kết luận. Kích hoạt nếu thiếu duyệt hoặc tỷ lệ vượt 5%. | Trưởng phòng Quản lý rủi ro dừng giữ tiền theo điểm mô hình, xử lý khoản giữ sai trong 1 ngày làm việc kể từ khi xác nhận và kiểm lại trước khi bật lại. |
+| R04 · Chênh lệch đề xuất duyệt theo vùng | Trước mỗi phiên bản và hằng tháng khi triển khai, đo tỷ số tỷ lệ đề xuất duyệt thấp nhất/cao nhất theo vùng. Kích hoạt nếu dưới 0,8. | Trưởng phòng Tuyển dụng tài xế chặn phát hành hoặc tạm dừng dùng đề xuất, chuyển hồ sơ sang xét thủ công và kiểm định lại sau khi rà nhãn. |
+
+Khi vượt ngưỡng, owner ghi mã rủi ro, số đo và mẫu số, thời điểm phát hiện, phiên bản hoặc kỳ theo dõi, hạn xử lý và người nhận cảnh báo. Owner lưu kết quả kiểm lại cùng quyết định mở lại hoặc tiếp tục tạm dừng để nhóm rà ở kỳ sau.
