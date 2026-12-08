@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | chesschillchill | | | Rà 4 nguồn và tạo báo cáo sau lọc; phân loại khảo sát dòng 1–7; viết R01–R02; soạn phần kiểm soát dữ liệu và điều kiện sử dụng trong charter. |
 | 2 | anhphongtrng | | | Viết mục 2 datasheet từ báo cáo sau lọc; phân loại khảo sát dòng 8–14; viết R03–R04; soạn phần theo dõi và xử lý rủi ro trong charter. |
-| 3 | tqhungdl | | | Rà 15 thuộc tính và biến đại diện; cập nhật các hệ thống shadow và chia phần rà phân loại danh mục với N4; viết R05–R06; soạn phần quản lý danh mục AI và phân công trách nhiệm trong charter. |
+| 3 | tqhungdl | Trần Quang Hưng | 2A202603767 | Rà 15 thuộc tính và biến đại diện; cập nhật các hệ thống shadow và chia phần rà phân loại danh mục với N4; viết R05–R06; soạn phần quản lý danh mục AI và phân công trách nhiệm trong charter. |
 | 4 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Ghép datasheet mục 1 và 3–7, chốt kết luận và Y5–Y6; viết R07–R08, rà danh mục AI, tổng hợp lab-7.md và mục Quản trị AI trong charter. |
 
 ## Vai trong ba chu trình và Lab 7
