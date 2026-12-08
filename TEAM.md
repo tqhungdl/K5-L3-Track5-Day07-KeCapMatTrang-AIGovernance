@@ -6,7 +6,7 @@
 
 ## Thành viên
 
-Trên fork công khai, ghi tên GitHub; họ tên và MSSV chỉ ghi khi thành viên đồng ý công khai. Ghi phần việc ở Lab 7 và capstone vào cột Phân công.
+Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 7 và capstone vào cột Phân công.
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
