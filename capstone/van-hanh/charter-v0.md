@@ -68,7 +68,13 @@
 
 ## Quản trị AI
 
-Điền ở Ngày 7.
+Danh mục hiện ghi 11 cách dùng hệ thống AI, trong đó 6 cách dùng có tác động nội bộ CAO; bốn công cụ shadow được nhận diện từ khảo sát. Ưu tiên xử lý DriverFast A10 vì dữ liệu lịch sử có tỷ số duyệt theo vùng 0,66 và theo tuổi 0,77, đồng thời dừng ngay việc đưa dữ liệu cá nhân hoặc bí mật kết nối vào A11, A12 cho đến khi có kiểm soát. Mức rủi ro theo luật được ghi riêng trong danh mục, không thay cho mức tác động nội bộ.
+
+- Dùng lại catalog và lineage ở giai đoạn DU_LIEU và XAY_DUNG; quy tắc chất lượng ở DU_LIEU; phân loại và ma trận truy cập ở DU_LIEU và TRIEN_KHAI; cơ sở pháp lý, DPIA và quyền phản đối ở DINH_HINH, DU_LIEU và GIAM_SAT. Khi ngừng dùng, áp lịch lưu giữ và bằng chứng xóa ở THU_HOI. Đối chiếu từng kiểm soát trong `ngay-07/vong-doi.csv` trước khi chốt vòng đời.
+- Bổ sung kiểm định công bằng, độ đúng và khả năng can thiệp của người trước mỗi phiên bản ở KIEM_DINH; khi triển khai thì theo dõi chênh lệch theo nhóm, dữ liệu trôi dạt, khiếu nại và quyết định bị đảo ở GIAM_SAT. Owner dừng dùng và chuyển sang xét thủ công khi vượt ngưỡng trong sổ rủi ro.
+- Mọi tập dữ liệu dùng huấn luyện phải có datasheet ghi nguồn, mục đích đồng ý, lọc phản đối, nhãn, thành phần theo nhóm, đặc trưng, phạm vi dùng và bảo trì. Trưởng phòng Tuyển dụng tài xế là owner của tập DriverFast; Pháp chế duyệt phạm vi sử dụng trước khi cấp dữ liệu cho từng phiên bản. Datasheet hiện kết luận CHUA_DUNG_DUOC nên chưa phát hành mô hình trên tập này.
+- Giới tính, tuổi, tình trạng hôn nhân và khu vực được giữ ở kho kiểm định tách biệt, không làm đặc trưng tuyển chọn. Tên và thiết bị bị loại; `nam_kinh_nghiem` tạm loại vì mức thiếu chênh 22 điểm phần trăm giữa nữ và nam. Chi tiết ở `ngay-07/quyet-dinh-thuoc-tinh.csv`.
+- Y1–Y4 là bốn yêu cầu từ nguyên tắc OECD phải có chỉ số, ngưỡng, dữ liệu, owner và nhịp kiểm trước khi hoàn tất chu trình 3. Y5–Y6 đặt điều kiện xem lại DriverFast: tỷ số đề xuất duyệt theo tuổi và khu vực ít nhất 0,8 trên tập kiểm định; 0 hồ sơ ngoài nguồn được duyệt, 0 hồ sơ phản đối và 0 cột nhận diện trực tiếp trong tập huấn luyện.
 
 > Thay dòng "Điền ở Ngày 7." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
 >
@@ -89,5 +95,9 @@ Theo dõi các mục trong [sổ rủi ro AI](../../ngay-07/risk-register.csv). 
 | R02 · Dữ liệu cá nhân đưa vào ChatMau | Hằng tháng, rà số lượt đưa dữ liệu cá nhân vào công cụ. Ngưỡng là 0. | Trưởng phòng Marketing dừng việc đưa dữ liệu cá nhân vào công cụ, báo đầu mối bảo vệ dữ liệu cá nhân để xác định phạm vi và theo dõi việc chuyển sang công cụ được duyệt. |
 | R03 · Giữ nhầm tiền cuốc xe | Trước khi giữ tiền, kiểm 100% đề xuất đã được duyệt thủ công. Hằng tuần, rà tỷ lệ giữ nhầm trên số cuốc đã tạm giữ và có kết luận. Kích hoạt nếu thiếu duyệt hoặc tỷ lệ vượt 5%. | Trưởng phòng Quản lý rủi ro dừng giữ tiền theo điểm mô hình, xử lý khoản giữ sai trong 1 ngày làm việc kể từ khi xác nhận và kiểm lại trước khi bật lại. |
 | R04 · Chênh lệch đề xuất duyệt theo vùng | Trước mỗi phiên bản và hằng tháng khi triển khai, đo tỷ số tỷ lệ đề xuất duyệt thấp nhất/cao nhất theo vùng. Kích hoạt nếu dưới 0,8. | Trưởng phòng Tuyển dụng tài xế chặn phát hành hoặc tạm dừng dùng đề xuất, chuyển hồ sơ sang xét thủ công và kiểm định lại sau khi rà nhãn. |
+| R05 · ETA dự báo quá ngắn | Hằng tuần đo tỷ lệ chuyến trong mỗi khu vực và khung giờ bị dự báo ngắn hơn thực tế trên 5 phút; kích hoạt khi tỷ lệ vượt 10%. | Trưởng phòng Vận hành vùng mở rộng khoảng chờ hiển thị và kiểm định lại trước khi khôi phục. |
+| R06 · Lộ gợi ý điểm đến khi đổi tài khoản | Trước mỗi phiên bản, kiểm thử đăng xuất và đổi tài khoản; ngưỡng 0 gợi ý từ tài khoản trước còn xuất hiện. | Trưởng phòng Sản phẩm khách hàng chặn phát hành hoặc tắt gợi ý cá nhân hóa, sửa và kiểm thử lại. |
+| R07 · Thiếu kinh nghiệm lệch theo giới | Trước mỗi phiên bản đo chênh lệch tỷ lệ thiếu theo giới; chỉ xem xét lại cột khi chênh không quá 5 điểm phần trăm và tỷ số đề xuất duyệt theo giới ít nhất 0,8. | Trưởng phòng Tuyển dụng tài xế tiếp tục loại cột khi chưa đạt và rà quy trình thu thập. |
+| R08 · Lộ bí mật qua trợ lý lập trình | Rà hằng tuần nhật ký gửi ra ngoài; ngưỡng 0 chuỗi kết nối hoặc khóa. | Giám đốc Sản phẩm dừng công cụ chưa duyệt, giao bộ phận an toàn thông tin kiểm tra và thay bí mật có thể đã lộ. |
 
 Khi vượt ngưỡng, owner ghi mã rủi ro, số đo và mẫu số, thời điểm phát hiện, phiên bản hoặc kỳ theo dõi, hạn xử lý và người nhận cảnh báo. Owner lưu kết quả kiểm lại cùng quyết định mở lại hoặc tiếp tục tạm dừng để nhóm rà ở kỳ sau.

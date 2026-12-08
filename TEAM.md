@@ -12,6 +12,8 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |
+| 3 | | | | |
+| 4 | SonVinUni | | | Ghép datasheet mục 1 và 3–7, chốt kết luận và Y5–Y6; viết R07–R08, rà danh mục AI, tổng hợp lab-7.md và mục Quản trị AI trong charter. |
 
 ## Vai trong ba chu trình và Lab 7
 
@@ -28,7 +30,7 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @SonVinUni
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Tổng hợp datasheet từ quyết định nguồn và báo cáo sau lọc; viết Y5–Y6, R07–R08 và ghép ghi chép, danh mục, charter của nhóm.
+- Điều học được: Bỏ giới tính khỏi đầu vào chưa loại được thiên lệch; dữ liệu thiếu và nhãn duyệt cũ vẫn có thể mang thông tin về giới và khu vực, nên phải giữ thuộc tính nhóm riêng để kiểm định.
