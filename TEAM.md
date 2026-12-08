@@ -11,7 +11,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub      | Họ và tên       | MSSV        | Phân công                                                                                                                                                                                      |
 | --: | --------------- | --------------- | ----------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 |   1 | chesschillchill | Nguyễn Tiến Đạt | 2A202603752 | Rà 4 nguồn và tạo báo cáo sau lọc; phân loại khảo sát dòng 1–7; viết R01–R02; soạn phần kiểm soát dữ liệu và điều kiện sử dụng trong charter.                                                  |
-|   2 | anhphongtrng    |                 |             | Viết mục 2 datasheet từ báo cáo sau lọc; phân loại khảo sát dòng 8–14; viết R03–R04; soạn phần theo dõi và xử lý rủi ro trong charter.                                                         |
+|   2 | anhphongtrng    | Trần Nguyễn Anh Phong | 2A202603629 | Viết mục 2 datasheet từ báo cáo sau lọc; phân loại khảo sát dòng 8–14; viết R03–R04; soạn phần theo dõi và xử lý rủi ro trong charter.                                                         |
 |   3 | tqhungdl        | Trần Quang Hưng | 2A202603767 | Rà 15 thuộc tính và biến đại diện; cập nhật các hệ thống shadow và chia phần rà phân loại danh mục với N4; viết R05–R06; soạn phần quản lý danh mục AI và phân công trách nhiệm trong charter. |
 |   4 | SonVinUni       | Võ Sỹ Thái Sơn  | 2A202603623 | Ghép datasheet mục 1 và 3–7, chốt kết luận và Y5–Y6; viết R07–R08, rà danh mục AI, tổng hợp lab-7.md và mục Quản trị AI trong charter.                                                         |
 
@@ -29,6 +29,11 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @anhphongtrng
+
+- Việc đã làm: Viết mục 2 của datasheet DriverFast dựa trên 977 hồ sơ sau lọc, phân loại phản hồi khảo sát dòng 8–14, viết R03 về giữ nhầm tiền cuốc xe và R04 về chênh lệch đề xuất duyệt theo khu vực. Bổ sung nhịp kiểm, ngưỡng và cách xử lý rủi ro vào charter.
+- Điều học được: Tỷ số duyệt theo khu vực là 0,66 trong nhãn lịch sử dù điểm test trung bình giữa các vùng khá gần nhau. Chênh lệch này là tín hiệu để rà lại cách gán nhãn và kiểm định tỷ lệ đề xuất duyệt theo vùng trước khi triển khai DriverFast.
 
 ### @tqhungdl
 
