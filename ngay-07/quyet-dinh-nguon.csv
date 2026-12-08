@@ -1,5 +1,5 @@
 nguon,quyet_dinh,can_cu,loc_bo,ghi_chu
-S1A_APP,…,…,,
-S1B_APP,…,…,,
-S2_MOI_GIOI,…,…,,
-S3_DOI_TAC,…,…,,
+S1A_APP,LOAI,"Không có đồng ý riêng cho huấn luyện; điều khoản chung ""cải thiện dịch vụ"" không đủ làm cơ sở cho mục đích mới (Luật 91/2025: đồng ý theo từng mục đích). Nhãn và nguồn thì tốt (tương quan điểm test với nhãn +0,42) nhưng thiếu cơ sở pháp lý.",,"Hỏi Pháp chế: có xin đồng ý bổ sung cho 900 hồ sơ này được không. Chỉ xem lại khi có đồng ý mới."
+S1B_APP,DUNG_CO_DIEU_KIEN,"Có ô đồng ý riêng, không bật sẵn, nêu rõ mục đích huấn luyện mô hình. Nhãn là quyết định của nhân viên tuyển dụng CaseCo, khớp với năng lực đo được (tương quan +0,40).",phan_doi_huan_luyen=co,"Bỏ 23 hồ sơ đã phản đối (quyền phản đối, Ngày 6). Chỉ dùng hồ sơ đã ẩn tên như nội dung đồng ý. Nhãn do người gán nên vẫn phải kiểm thiên lệch theo nhóm ở bước 2."
+S2_MOI_GIOI,LOAI,"Mua lại, mục đích ban đầu không rõ, không có bằng chứng đồng ý. Nhãn do môi giới tự gán, gần như không liên quan tới năng lực (tương quan -0,11).",,"Báo Pháp chế và phòng Mua hàng về hợp đồng mua 120 triệu đồng: xác minh nguồn gốc, cân nhắc xóa dữ liệu."
+S3_DOI_TAC,LOAI,"Hợp đồng sáp nhập chỉ cho phép ""phục vụ vận hành"", không có đồng ý cho huấn luyện. Nhãn theo tiêu chí tuyển của hãng cũ, khác tiêu chí CaseCo.",,"Hỏi Pháp chế: dùng cho huấn luyện có vượt phạm vi hợp đồng sáp nhập không."
