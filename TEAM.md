@@ -6,14 +6,14 @@
 
 ## Thành viên
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 7 và capstone vào cột Phân công.
+Trên fork công khai, ghi tên GitHub; họ tên và MSSV chỉ ghi khi thành viên đồng ý công khai. Ghi phần việc ở Lab 7 và capstone vào cột Phân công.
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |
 | 3 | | | | |
-| 4 | SonVinUni | | | Ghép datasheet mục 1 và 3–7, chốt kết luận và Y5–Y6; viết R07–R08, rà danh mục AI, tổng hợp lab-7.md và mục Quản trị AI trong charter. |
+| 4 | SonVinUni | Võ Sỹ Thái Sơn | 2A202603623 | Ghép datasheet mục 1 và 3–7, chốt kết luận và Y5–Y6; viết R07–R08, rà danh mục AI, tổng hợp lab-7.md và mục Quản trị AI trong charter. |
 
 ## Vai trong ba chu trình và Lab 7
 
