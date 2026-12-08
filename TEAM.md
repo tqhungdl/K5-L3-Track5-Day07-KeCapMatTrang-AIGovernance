@@ -10,25 +10,30 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | SonVinUni | | | Ghép datasheet mục 1 và 3–7, chốt kết luận và Y5–Y6; viết R07–R08, rà danh mục AI, tổng hợp lab-7.md và mục Quản trị AI trong charter. |
+| 1 | chesschillchill | | | Rà 4 nguồn và tạo báo cáo sau lọc; phân loại khảo sát dòng 1–7; viết R01–R02; soạn phần kiểm soát dữ liệu và điều kiện sử dụng trong charter. |
+| 2 | anhphongtrng | | | Viết mục 2 datasheet từ báo cáo sau lọc; phân loại khảo sát dòng 8–14; viết R03–R04; soạn phần theo dõi và xử lý rủi ro trong charter. |
+| 3 | tqhungdl | | | Rà 15 thuộc tính và biến đại diện; cập nhật các hệ thống shadow và chia phần rà phân loại danh mục với N4; viết R05–R06; soạn phần quản lý danh mục AI và phân công trách nhiệm trong charter. |
+| 4 | SonVinUni | | | Ghép datasheet mục 1 và 3–7, điều phối chốt kết luận và Y5–Y6; rà nửa danh mục còn lại, viết R07–R08 và ghép sổ rủi ro; tổng hợp ghi chép Lab 7 và charter, chạy tự kiểm cuối. |
 
 ## Vai trong ba chu trình và Lab 7
 
 Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to mô tả nguồn và sự cố, giữ giờ, đối chiếu khái niệm trên slide), **Người chạy** (chạy script, ghi kết quả vào `ngay-07/lab-7.md`).
 
-| Phần | Người gõ | Người đọc | Người chạy |
-|---|---|---|---|
-| Chu trình 1 · vòng đời AI | | | |
-| Chu trình 2 · rủi ro AI | | | |
-| Chu trình 3 · yêu cầu kiểm được | | | |
-| Lab 7 | | | |
+| Phần | Người gõ | Người đọc | Người chạy | Rà chéo |
+|---|---|---|---|---|
+| Chu trình 1 · vòng đời AI | chesschillchill | anhphongtrng | tqhungdl | SonVinUni |
+| Chu trình 2 · rủi ro AI | anhphongtrng | tqhungdl | SonVinUni | chesschillchill |
+| Chu trình 3 · yêu cầu kiểm được | tqhungdl | SonVinUni | chesschillchill | anhphongtrng |
+| Lab 7 | SonVinUni | chesschillchill | anhphongtrng | tqhungdl |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+
+### @tqhungdl
+
+- Việc đã làm: Viết R05 và R06 trong sổ rủi ro, lần lượt về ETA dự báo thời gian chờ quá ngắn và nguy cơ lộ gợi ý điểm đến khi đổi tài khoản trên thiết bị dùng chung. Với mỗi rủi ro, mình ghi bằng chứng, người chịu trách nhiệm, ngưỡng và cách xử lý.
+- Điều học được: Chỉ số cần đo đúng hậu quả cần ngăn. Với gợi ý điểm đến, tỷ lệ khách chọn gợi ý đo mức sử dụng, còn số lần gợi ý của tài khoản cũ xuất hiện sau khi đổi tài khoản mới kiểm được nguy cơ lộ lịch sử chuyến.
 
 ### @SonVinUni
 
